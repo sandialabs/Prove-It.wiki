@@ -9,4 +9,4 @@ This is simply to present a ToDo/wish list.  If you would like to work on any of
 * Write Python script to regenerate all proofs as a regression tester.
 * Use <a href="http://www.sphinx-doc.org/en/stable/">Sphinx</a>, or something like it, to generate documentation, integrated with proof notebooks.  The idea is to generate html that allows you to explore the proof libraries, with dependency links, and documentation.
 * Make a **Prove-It** website that will host the documentation / proofs.  One can browse the library of proof (and peruse the documented code) before downloading anything.
-* Publicity and support.  We want **Prove-It** to grow.
+* Publicity and support.  We want **Prove-It** to grow!
