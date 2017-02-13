@@ -1,6 +1,6 @@
 This is simply to present a ToDo/wish list.  If you would like to work on any of these items, let me know (wwitzel@sandia.gov).  Assistance will be greatly appreciated.  These are not necessarily in order of priority (but maybe a little):
 
-* Finish the tutorials!  The main set of tutorials are only about halfway done.  Furthermore, it would be great to have tutorials for the various packages.
+* Finish the tutorials!  The main set of tutorials is less than halfway done.  Furthermore, it would be great to have tutorials for the various packages.
 * Bring the proofs/automation in the logic package to some sort of "completion" (additions/changes may be made, but currently this is a work-in-progress).
 * Finish implementing **ExpressionTensor**s.  These are not functional in the current version of the code.  The main tricky issue has to do with substituting an **ExpressionTensor** into a block of another **ExpressionTensor** in an expandable way.  **ExpressionTensor**s are used, for example, in quantum circuit representations.  There is a matter of figuring out a good, clean way to defined alignments between an outer **ExpressionTensor** and sub-blocks.
 * Redo the Quantum Phase Estimation proof.  The old one is out-of-date, and a new one could show off automation and other efficiency.
