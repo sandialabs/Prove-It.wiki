@@ -1,4 +1,4 @@
-Welcome to the Prove-It wiki!  For now, this Wiki simply presents a ToDo/wish list.  If you would like to work on any of these items, let me know (wwitzel@sandia.gov).  Assistance will be greatly appreciated.  These are not necessarily in order of priority (but maybe a little):
+This is simply to present a ToDo/wish list.  If you would like to work on any of these items, let me know (wwitzel@sandia.gov).  Assistance will be greatly appreciated.  These are not necessarily in order of priority (but maybe a little):
 
 * Finish the tutorials!  The main set of tutorials are only about halfway done.  Furthermore, it would be great to have tutorials for the various packages.
 * Bring the proofs/automation in the logic package to some sort of "completion" (additions/changes may be made, but currently this is a work-in-progress).
